@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PT Peyek Budasih Nusantara | Manufaktur Rempeyek Tradisi Skala Industri &amp; Ekspor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    /* Inlined Complete Design System for Standalone Artifact Preview */
+    :root {
+      --bg-parchment: #FBF9F4;
+      --bg-surface: #FFFFFF;
+      --bg-surface-warm: #F4EFE6;
+      --bg-surface-tint: #EFE9DD;
+      --primary-terracotta: #9A3412;
+      --primary-hover: #7C2D12;
+      --primary-soft: #FFEDD5;
+      --spice-amber: #D97706;
+      --spice-amber-light: #FEF3C7;
+      --daun-jeruk: #1E3A2B;
+      --daun-jeruk-light: #E8F0EB;
+      --daun-jeruk-border: #A3C2AF;
+      --text-espresso: #1C1917;
+      --text-muted: #57534E;
+      --text-light: #A8A29E;
+      --border-warm: #E7E0D3;
+      --border-strong: #D6CCA8;
+      --accent-red: #B91C1C;
+      --success: #15803D;
+      --success-soft: #DCFCE7;
+      --font-heading: 'Playfair Display', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --shadow-warm-sm: 0 1px 3px rgba(44, 28, 18, 0.05);
+      --shadow-warm-md: 0 4px 12px rgba(44, 28, 18, 0.08);
+      --shadow-warm-lg: 0 12px 30px rgba(44, 28, 18, 0.12);
+      --shadow-elevated: 0 20px 45px -10px rgba(44, 28, 18, 0.15);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-parchment);
+      color: var(--text-espresso);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      background-image: radial-gradient(rgba(154, 52, 18, 0.03) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    h1, h2, h3, h4, .font-heading { font-family: var(--font-heading); color: var(--text-espresso); line-height: 1.25; }
+    .font-mono { font-family: var(--font-mono); }
+    .container { width: 100%; max-width: 1240px; margin-left: auto; margin-right: auto; padding-left: 1.5rem; padding-right: 1.5rem; }
+    .section { padding-top: 5rem; padding-bottom: 5rem; position: relative; }
+
+    .top-ticker {
+      background-color: var(--daun-jeruk);
+      color: #F8F9FA;
+      font-size: 0.8125rem;
+      padding: 0.5rem 1rem;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .top-ticker a { color: #FEF3C7; text-decoration: underline; text-underline-offset: 2px; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background-color: rgba(251, 249, 244, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-warm);
+    }
+    .nav-container { display: flex; align-items: center; justify-content: space-between; height: 4.75rem; }
+    .brand-emblem { display: flex; align-items: center; gap: 0.875rem; text-decoration: none; color: inherit; }
+    .brand-logo-badge {
+      width: 48px; height: 48px; border-radius: var(--radius-md);
+      background: linear-gradient(135deg, var(--primary-terracotta), #7C2D12);
+      color: #FFFFFF; display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-heading); font-weight: 800; font-size: 1.35rem;
+      border: 1px solid #B45309; box-shadow: 0 4px 10px rgba(154, 52, 18, 0.25);
+    }
+    .brand-text h1 { font-size: 1.15rem; font-weight: 700; margin: 0; }
+    .brand-text span { font-size: 0.725rem; font-family: var(--font-mono); color: var(--daun-jeruk); text-transform: uppercase; letter-spacing: 0.8px; font-weight: 600; }
+
+    .nav-menu { display: flex; align-items: center; gap: 1.5rem; list-style: none; }
+    .nav-link { font-size: 0.9rem; font-weight: 600; color: var(--text-muted); text-decoration: none; transition: color 0.2s ease; padding: 0.35rem 0; }
+    .nav-link:hover { color: var(--primary-terracotta); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      font-family: var(--font-body); font-size: 0.875rem; font-weight: 600;
+      padding: 0.65rem 1.25rem; border-radius: var(--radius-md);
+      text-decoration: none; cursor: pointer; transition: all 0.2s ease; border: 1px solid transparent;
+    }
+    .btn-primary { background-color: var(--primary-terracotta); color: #FFFFFF; box-shadow: 0 2px 6px rgba(154, 52, 18, 0.25); }
+    .btn-primary:hover { background-color: var(--primary-hover); transform: translateY(-1px); }
+    .btn-secondary { background-color: var(--bg-surface); color: var(--text-espresso); border-color: var(--border-warm); }
+    .btn-secondary:hover { background-color: var(--bg-surface-warm); }
+    .btn-sm { font-size: 0.8rem; padding: 0.45rem 0.85rem; border-radius: var(--radius-sm); }
+    .btn-lg { font-size: 1rem; padding: 0.85rem 1.75rem; border-radius: var(--radius-lg); }
+
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.75rem; font-weight: 700;
+      padding: 0.25rem 0.65rem; border-radius: 9999px; letter-spacing: 0.3px; text-transform: uppercase;
+    }
+    .badge-terracotta { background-color: var(--primary-soft); color: var(--primary-terracotta); border: 1px solid rgba(154, 52, 18, 0.2); }
+    .badge-daunjeruk { background-color: var(--daun-jeruk-light); color: var(--daun-jeruk); border: 1px solid var(--daun-jeruk-border); }
+    .badge-amber { background-color: var(--spice-amber-light); color: #92400E; border: 1px solid rgba(217, 119, 6, 0.3); }
+
+    /* Hero */
+    .hero-section {
+      padding-top: 3.5rem; padding-bottom: 5rem;
+      background: linear-gradient(180deg, rgba(251, 249, 244, 1) 0%, rgba(244, 239, 230, 0.6) 100%);
+      border-bottom: 1px solid var(--border-warm);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3.5rem; align-items: center; }
+    .hero-content h1 { font-size: 3.1rem; font-weight: 800; margin-top: 1rem; margin-bottom: 1.25rem; letter-spacing: -0.5px; }
+    .hero-content h1 em { font-style: italic; color: var(--primary-terracotta); }
+    .hero-lead { font-size: 1.1rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 2rem; }
+    .hero-badges-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2.25rem; }
+    .hero-trust-item {
+      display: flex; align-items: center; gap: 0.5rem; background-color: var(--bg-surface);
+      border: 1px solid var(--border-warm); padding: 0.4rem 0.85rem; border-radius: var(--radius-sm);
+      font-size: 0.8rem; font-weight: 600; box-shadow: var(--shadow-warm-sm);
+    }
+    .hero-visual-card {
+      background-color: var(--bg-surface); border: 1px solid var(--border-warm);
+      border-radius: var(--radius-xl); padding: 1.75rem; box-shadow: var(--shadow-elevated); position: relative;
+    }
+    .peyek-plate-art {
+      width: 100%; height: 280px;
+      background: radial-gradient(circle at center, #FFF8EC 0%, #EFE5D3 80%, #DFD2BC 100%);
+      border-radius: var(--radius-lg); border: 3px solid #D6CCA8;
+      display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;
+    }
+    .peyek-crisp-graphic { width: 210px; height: 190px; filter: drop-shadow(0 15px 20px rgba(124, 45, 18, 0.25)); }
+    .lab-floating-pill {
+      position: absolute; background-color: var(--bg-surface); border: 1px solid var(--border-warm);
+      border-radius: var(--radius-md); padding: 0.6rem 0.9rem; box-shadow: var(--shadow-warm-md);
+      display: flex; align-items: center; gap: 0.65rem; font-size: 0.775rem; z-index: 10;
+    }
+    .lab-pill-1 { top: 1rem; left: 1rem; }
+    .lab-pill-2 { bottom: 1.25rem; right: 1.25rem; }
+
+    /* Stats Banner */
+    .stats-banner { background-color: var(--daun-jeruk); color: #FFFFFF; padding: 2.5rem 0; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+    .stat-item { border-left: 2px solid rgba(255,255,255,0.25); padding-left: 1.25rem; }
+    .stat-number { font-family: var(--font-heading); font-size: 2.25rem; font-weight: 800; color: #FEF3C7; line-height: 1.1; margin-bottom: 0.25rem; }
+    .stat-label { font-size: 0.85rem; color: #E2E8F0; }
+
+    /* Section Headers */
+    .section-header { text-align: center; max-width: 760px; margin: 0 auto 3.5rem; }
+    .section-eyebrow { font-family: var(--font-mono); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--primary-terracotta); margin-bottom: 0.75rem; display: inline-block; }
+    .section-title { font-size: 2.4rem; font-weight: 800; margin-bottom: 1rem; }
+    .section-description { font-size: 1.05rem; color: var(--text-muted); }
+
+    /* Product Grid */
+    .product-filter-tabs { display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 2.75rem; flex-wrap: wrap; }
+    .filter-btn {
+      background-color: var(--bg-surface); border: 1px solid var(--border-warm);
+      padding: 0.55rem 1.15rem; border-radius: 9999px; font-size: 0.875rem; font-weight: 600;
+      color: var(--text-muted); cursor: pointer; transition: all 0.2s ease;
+    }
+    .filter-btn.active { background-color: var(--primary-terracotta); border-color: var(--primary-terracotta); color: #FFFFFF; }
+    .products-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+    .product-card {
+      background-color: var(--bg-surface); border: 1px solid var(--border-warm);
+      border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: var(--shadow-warm-sm); transition: transform 0.3s ease;
+    }
+    .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-warm-lg); }
+    .product-img-box { height: 210px; background-color: var(--bg-surface-warm); display: flex; align-items: center; justify-content: center; position: relative; border-bottom: 1px solid var(--border-warm); }
+    .product-content { padding: 1.5rem; display: flex; flex-direction: column; flex-grow: 1; }
+    .product-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .product-desc { font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1.25rem; line-height: 1.55; flex-grow: 1; }
+    .product-specs-list { background-color: var(--bg-surface-warm); border-radius: var(--radius-sm); padding: 0.75rem 1rem; font-size: 0.775rem; margin-bottom: 1.25rem; border: 1px solid var(--border-warm); }
+    .spec-row { display: flex; justify-content: space-between; padding: 0.25rem 0; border-bottom: 1px dashed rgba(0,0,0,0.06); }
+    .spec-row:last-child { border-bottom: none; }
+
+    /* Process 5 Pilar */
+    .process-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.25rem; }
+    .process-step-card { background-color: var(--bg-surface); border: 1px solid var(--border-warm); border-radius: var(--radius-md); padding: 1.5rem 1.15rem; }
+    .process-step-num { font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: var(--primary-terracotta); background-color: var(--primary-soft); display: inline-block; padding: 0.2rem 0.5rem; border-radius: 4px; margin-bottom: 0.85rem; }
+    .process-step-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .process-step-desc { font-size: 0.8125rem; color: var(--text-muted); line-height: 1.5; }
+
+    /* Calculator */
+    .calculator-panel { background-color: var(--bg-surface); border: 1px solid var(--border-warm); border-radius: var(--radius-xl); box-shadow: var(--shadow-warm-lg); overflow: hidden; }
+    .calc-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; }
+    .calc-form-side { padding: 2.75rem; border-right: 1px solid var(--border-warm); }
+    .calc-result-side { background-color: var(--bg-surface-warm); padding: 2.75rem; display: flex; flex-direction: column; justify-content: space-between; }
+    .calc-group { margin-bottom: 1.5rem; }
+    .calc-group label { display: block; font-size: 0.875rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .range-slider-wrap { display: flex; align-items: center; gap: 1.25rem; }
+    .range-slider { flex-grow: 1; accent-color: var(--primary-terracotta); height: 6px; cursor: pointer; }
+    .slider-val-box { background-color: var(--bg-surface); border: 1px solid var(--border-warm); padding: 0.4rem 0.85rem; border-radius: var(--radius-sm); font-family: var(--font-mono); font-weight: 700; font-size: 0.9rem; min-width: 110px; text-align: center; }
+    .calc-select, .calc-input { width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border-warm); border-radius: var(--radius-md); font-family: var(--font-body); font-size: 0.9rem; outline: none; background: #FFF; }
+    .result-kpi-box { background-color: var(--bg-surface); border: 1px solid var(--border-warm); border-radius: var(--radius-md); padding: 1.25rem; margin-bottom: 1rem; }
+    .result-kpi-box .label { font-size: 0.775rem; text-transform: uppercase; color: var(--text-muted); margin-bottom: 0.35rem; }
+    .result-kpi-box .val-highlight { font-family: var(--font-mono); font-size: 1.75rem; font-weight: 800; color: var(--primary-terracotta); }
+    .result-row { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid var(--border-warm); font-size: 0.85rem; }
+
+    /* Industrial AI PeyekVision */
+    .vision-scanner-container { background-color: #18181B; color: #F4F4F5; border-radius: var(--radius-xl); padding: 2.25rem; border: 1px solid #27272A; }
+    .vision-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 1.25rem; border-bottom: 1px solid #27272A; margin-bottom: 1.5rem; }
+    .vision-live-indicator { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.775rem; background-color: rgba(34, 197, 94, 0.15); color: #4ADE80; border: 1px solid rgba(34, 197, 94, 0.3); padding: 0.3rem 0.75rem; border-radius: 9999px; }
+    .live-dot { width: 8px; height: 8px; background-color: #22C55E; border-radius: 50%; }
+    .conveyor-viewport { background: #09090B; border: 1px solid #3F3F46; border-radius: var(--radius-md); height: 240px; position: relative; overflow: hidden; display: flex; align-items: center; }
+    .conveyor-belt-grid { position: absolute; inset: 0; background-image: repeating-linear-gradient(90deg, #18181B 0px, #18181B 30px, #27272A 31px, #18181B 32px); }
+    .conveyor-items-row { display: flex; align-items: center; justify-content: space-around; width: 100%; position: relative; z-index: 5; }
+    .vision-piece { width: 120px; height: 120px; position: relative; display: flex; align-items: center; justify-content: center; }
+    .bounding-box-ai { position: absolute; inset: -6px; border: 2px dashed #22C55E; border-radius: 8px; background-color: rgba(34, 197, 94, 0.05); }
+    .bounding-box-ai.rejected { border-color: #EF4444; background-color: rgba(239, 68, 68, 0.08); }
+    .ai-tag-floating { position: absolute; top: -24px; left: 0; background-color: #22C55E; color: #000; font-family: var(--font-mono); font-size: 0.65rem; font-weight: 700; padding: 0.15rem 0.4rem; border-radius: 3px; white-space: nowrap; }
+    .bounding-box-ai.rejected .ai-tag-floating { background-color: #EF4444; color: #FFF; }
+    .vision-telemetry-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.5rem; }
+    .v-telemetry-card { background-color: #27272A; border: 1px solid #3F3F46; border-radius: var(--radius-sm); padding: 1rem; }
+    .v-telemetry-card .v-title { font-size: 0.725rem; color: #A1A1AA; text-transform: uppercase; margin-bottom: 0.35rem; }
+    .v-telemetry-card .v-data { font-family: var(--font-mono); font-size: 1.25rem; font-weight: 700; color: #F4F4F5; }
+
+    /* Dashboard */
+    .dashboard-preview-card { background-color: var(--bg-surface); border: 1px solid var(--border-warm); border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-warm-lg); }
+    .dash-topbar { background-color: var(--bg-surface-warm); padding: 1rem 1.5rem; border-bottom: 1px solid var(--border-warm); display: flex; justify-content: space-between; align-items: center; }
+    .dash-tabs-nav { display: flex; gap: 0.5rem; }
+    .dash-tab-btn { background: transparent; border: none; font-size: 0.85rem; font-weight: 600; color: var(--text-muted); padding: 0.45rem 1rem; border-radius: var(--radius-sm); cursor: pointer; }
+    .dash-tab-btn.active { background-color: var(--bg-surface); color: var(--primary-terracotta); box-shadow: var(--shadow-warm-sm); }
+    .dash-body { padding: 2rem; }
+    .dash-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin-bottom: 2rem; }
+    .dash-kpi-box { background-color: var(--bg-parchment); border: 1px solid var(--border-warm); border-radius: var(--radius-md); padding: 1.25rem; }
+    .dash-kpi-box .dash-kpi-title { font-size: 0.775rem; color: var(--text-muted); margin-bottom: 0.35rem; }
+    .dash-kpi-box .dash-kpi-val { font-family: var(--font-mono); font-size: 1.5rem; font-weight: 800; color: var(--text-espresso); }
+    .dash-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; text-align: left; }
+    .dash-table th { background-color: var(--bg-surface-warm); padding: 0.75rem 1rem; font-weight: 700; border-bottom: 1px solid var(--border-warm); }
+    .dash-table td { padding: 0.85rem 1rem; border-bottom: 1px solid var(--border-warm); }
+
+    /* Floating Chat */
+    .floating-assistant-btn {
+      position: fixed; bottom: 2rem; right: 2rem; z-index: 100;
+      background-color: var(--daun-jeruk); color: #FFFFFF; border: 2px solid #A3C2AF;
+      border-radius: 9999px; padding: 0.85rem 1.4rem; display: flex; align-items: center; gap: 0.75rem;
+      box-shadow: var(--shadow-elevated); cursor: pointer; font-weight: 700; font-size: 0.9rem;
+    }
+    .chat-modal-window {
+      position: fixed; bottom: 5.5rem; right: 2rem; width: 400px; max-width: calc(100vw - 2rem);
+      height: 520px; background-color: var(--bg-surface); border: 1px solid var(--border-warm);
+      border-radius: var(--radius-xl); box-shadow: var(--shadow-elevated); z-index: 110;
+      display: none; flex-direction: column; overflow: hidden;
+    }
+    .chat-modal-window.open { display: flex; }
+    .chat-header { background-color: var(--daun-jeruk); color: #FFFFFF; padding: 1rem 1.25rem; display: flex; align-items: center; justify-content: space-between; }
+    .chat-close-btn { background: none; border: none; color: #FFFFFF; cursor: pointer; font-size: 1.25rem; }
+    .chat-messages-area { flex-grow: 1; padding: 1rem; overflow-y: auto; display: flex; flex-direction: column; gap: 0.85rem; background-color: var(--bg-parchment); }
+    .msg-bubble { max-width: 82%; padding: 0.75rem 0.95rem; border-radius: var(--radius-md); font-size: 0.85rem; line-height: 1.45; }
+    .msg-assistant { align-self: flex-start; background-color: var(--bg-surface); border: 1px solid var(--border-warm); }
+    .msg-user { align-self: flex-end; background-color: var(--primary-terracotta); color: #FFF; }
+    .chat-quick-chips { padding: 0.5rem 0.75rem; display: flex; gap: 0.4rem; overflow-x: auto; background-color: var(--bg-surface-warm); border-top: 1px solid var(--border-warm); }
+    .quick-chip { background-color: var(--bg-surface); border: 1px solid var(--border-warm); border-radius: 9999px; padding: 0.25rem 0.65rem; font-size: 0.725rem; white-space: nowrap; cursor: pointer; }
+    .chat-input-bar { padding: 0.75rem 1rem; display: flex; gap: 0.5rem; border-top: 1px solid var(--border-warm); background-color: var(--bg-surface); }
+    .chat-input-bar input { flex-grow: 1; border: 1px solid var(--border-warm); border-radius: var(--radius-sm); padding: 0.5rem 0.75rem; font-size: 0.85rem; outline: none; }
+    .chat-input-bar button { background-color: var(--primary-terracotta); color: #FFF; border: none; padding: 0 1rem; border-radius: var(--radius-sm); cursor: pointer; font-weight: 600; }
+
+    /* Modals */
+    .modal-overlay { position: fixed; inset: 0; background-color: rgba(28, 25, 23, 0.65); backdrop-filter: blur(4px); z-index: 120; display: none; align-items: center; justify-content: center; padding: 1rem; }
+    .modal-overlay.open { display: flex; }
+    .modal-card { background-color: var(--bg-surface); border: 1px solid var(--border-warm); border-radius: var(--radius-xl); max-width: 620px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 2.25rem; position: relative; box-shadow: var(--shadow-elevated); }
+    .modal-close-corner { position: absolute; top: 1.5rem; right: 1.5rem; background: none; border: none; font-size: 1.5rem; color: var(--text-muted); cursor: pointer; }
+
+    /* Footer */
+    .site-footer { background-color: #141210; color: #E7E5E4; padding-top: 4.5rem; padding-bottom: 2rem; border-top: 2px solid var(--primary-terracotta); }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.25fr; gap: 3rem; margin-bottom: 3.5rem; }
+    .footer-col h4 { color: #FFFFFF; font-size: 1.15rem; margin-bottom: 1.25rem; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 0.65rem; }
+    .footer-col ul li a { color: #A8A29E; text-decoration: none; font-size: 0.875rem; }
+    .footer-bottom-bar { border-top: 1px solid #292524; padding-top: 1.75rem; display: flex; justify-content: space-between; font-size: 0.8125rem; color: #78716C; }
+
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .process-grid { grid-template-columns: repeat(3, 1fr); }
+      .calc-grid { grid-template-columns: 1fr; }
+      .calc-form-side { border-right: none; border-bottom: 1px solid var(--border-warm); }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .nav-menu { display: none; }
+      .hero-content h1 { font-size: 2.25rem; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .products-grid { grid-template-columns: 1fr; }
+      .process-grid { grid-template-columns: 1fr; }
+      .vision-telemetry-grid { grid-template-columns: repeat(2, 1fr); }
+      .dash-kpis { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Compliance Ticker -->
+  <aside class="top-ticker">
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+      <div>
+        <span>🏭 <strong>Pabrik Berstandar Higienis:</strong> Bersertifikat HACCP, BPOM RI MD 273111003450, &amp; Halal ID00110000234190122</span>
+      </div>
+      <div style="display: flex; gap: 1.25rem;">
+        <span>Uji Lab: Air &lt; 1.8%</span>
+        <span>Filtrasi Minyak 3x</span>
+        <a href="#kemitraan">Permintaan Sampel Uji Rasa B2B &rarr;</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#" class="brand-emblem">
+        <div class="brand-logo-badge">PB</div>
+        <div class="brand-text">
+          <h1>PT PEYEK BUDASIH</h1>
+          <span>TRADISI NUSANTARA • MODERN FMCG</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="#profil" class="nav-link">Profil</a></li>
+        <li><a href="#produk" class="nav-link">Varian &amp; Mutu</a></li>
+        <li><a href="#fasilitas" class="nav-link">Fasilitas Pabrik</a></li>
+        <li><a href="#kalkulator" class="nav-link">Kalkulator B2B</a></li>
+        <li><a href="#peyekvision" class="nav-link">PeyekVision™ QC</a></li>
+        <li><a href="#dashboard" class="nav-link">Portal Operasional</a></li>
+      </ul>
+
+      <button class="btn btn-primary btn-sm" onclick="document.getElementById('sample-modal').classList.add('open')">
+        Minta Sampel B2B
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="profil">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="badge badge-terracotta">Manufaktur Rempeyek Terstandarisasi Sejak 1998</span>
+          <h1>Merawat Keaslian Rempah Nusantara, Menghadirkan <em>Renyah Berstandar Dunia.</em></h1>
+          <p class="hero-lead">
+            Bermula dari wajan dapur Ibu Budasih di Boyolali, <strong>PT Peyek Budasih Nusantara</strong> kini berkembang menjadi produsen rempeyek semi-otomatis berkapasitas 15 ton/bulan. Menggabungkan kemurnian rempah kencur, daun jeruk purut segar, dan penirisan sentrifugal modern berstandar HACCP untuk memasok ritel modern nasional, katering maskapai, dan diaspora global.
+          </p>
+
+          <div class="hero-badges-row">
+            <div class="hero-trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>BPOM RI MD &amp; Halal MUI</span>
+            </div>
+            <div class="hero-trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>Uji Lab: Air &lt; 1.8% &amp; FFA &lt; 0.25%</span>
+            </div>
+            <div class="hero-trust-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7h-7L10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/></svg>
+              <span>140+ Petani &amp; Nelayan Binaan</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="#kalkulator" class="btn btn-primary btn-lg">Simulasi Kemitraan &amp; Grosir</a>
+            <a href="#fasilitas" class="btn btn-secondary btn-lg">Tur Fasilitas Pabrik</a>
+          </div>
+        </div>
+
+        <div class="hero-visual-card">
+          <div class="lab-floating-pill lab-pill-1">
+            <div style="width:24px; height:24px; background:var(--success-soft); color:var(--success); border-radius:4px; display:flex; align-items:center; justify-content:center; font-weight:700;">✓</div>
+            <div>
+              <div style="font-weight: 700; color: var(--text-espresso);">Tiris Sentrifugal 1200 RPM</div>
+              <div style="color: var(--text-muted); font-size: 0.7rem;">Kadar minyak residu &lt; 3.2%</div>
+            </div>
+          </div>
+
+          <div class="peyek-plate-art">
+            <svg class="peyek-crisp-graphic" viewBox="0 0 240 220" fill="none">
+              <path d="M30 110C24 65 65 30 120 25C175 20 215 55 210 110C205 165 170 195 120 192C70 189 36 155 30 110Z" fill="#E29E38"/>
+              <path d="M40 108C36 72 72 42 120 38C168 34 200 66 198 108C196 150 162 178 120 175C78 172 44 144 40 108Z" fill="#F4B855"/>
+              <ellipse cx="85" cy="75" rx="14" ry="9" transform="rotate(-30 85 75)" fill="#782E11"/>
+              <ellipse cx="84" cy="74" rx="11" ry="6" transform="rotate(-30 84 74)" fill="#9A3C17"/>
+              <ellipse cx="145" cy="80" rx="15" ry="10" transform="rotate(35 145 80)" fill="#782E11"/>
+              <ellipse cx="144" cy="79" rx="12" ry="7" transform="rotate(35 144 79)" fill="#9A3C17"/>
+              <ellipse cx="115" cy="118" rx="14" ry="9" transform="rotate(5 115 118)" fill="#782E11"/>
+              <ellipse cx="160" cy="135" rx="13" ry="8" transform="rotate(-40 160 135)" fill="#782E11"/>
+              <path d="M98 68Q108 64 115 72" stroke="#165B32" stroke-width="3" stroke-linecap="round"/>
+              <path d="M132 98Q140 106 142 118" stroke="#165B32" stroke-width="3" stroke-linecap="round"/>
+              <path d="M78 102Q88 108 92 118" stroke="#165B32" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="lab-floating-pill lab-pill-2">
+            <div style="width:24px; height:24px; background:var(--spice-amber-light); color:#B45309; border-radius:4px; display:flex; align-items:center; justify-content:center; font-weight:700;">⚡</div>
+            <div>
+              <div style="font-weight: 700; color: var(--text-espresso);">Kemasan Nitrogen Flush</div>
+              <div style="color: var(--text-muted); font-size: 0.7rem;">O₂ &lt; 0.5% • Tahan 12 Bulan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Banner -->
+  <aside class="stats-banner">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number">15.000 kg</div>
+          <div class="stat-label">Kapasitas Produksi / Bulan</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">&lt; 1.8%</div>
+          <div class="stat-label">Kadar Air Uji Lab Terstandarisasi</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">140+</div>
+          <div class="stat-label">Mitra Petani Kacang &amp; Nelayan</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">4 Negara</div>
+          <div class="stat-label">Destinasi Ekspor &amp; Jaringan Ritel</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Section 2: Varian Produk -->
+  <section class="section" id="produk">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">KATALOG PRODUK TERUJI</span>
+        <h2 class="section-title">Enam Varian Unggulan, Satu Standar Mutu</h2>
+        <p class="section-description">
+          Dibuat dari beras putih premium giling basah, rempah segar tanpa perisa sintetik, dan wajan otomatis termostatik 165°C.
+        </p>
+      </div>
+
+      <div class="product-filter-tabs">
+        <button class="filter-btn active" data-filter="semua">Semua Varian</button>
+        <button class="filter-btn" data-filter="ritel">Ritel Modern (Pouch)</button>
+        <button class="filter-btn" data-filter="canister">Gift Canister Tin</button>
+        <button class="filter-btn" data-filter="horeka">Bulk Horeka / Maskapai</button>
+        <button class="filter-btn" data-filter="ekspor">Standar Ekspor</button>
+      </div>
+
+      <div class="products-grid" id="products-grid-container"></div>
+    </div>
+  </section>
+
+  <!-- Section 3: 5 Pilar Mutu -->
+  <section class="section" id="fasilitas" style="background-color: var(--bg-surface-warm); border-top: 1px solid var(--border-warm); border-bottom: 1px solid var(--border-warm);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">INTEGRITAS MANUFAKTUR PANGAN</span>
+        <h2 class="section-title">5 Pilar Higienitas Pabrik Terpadu</h2>
+        <p class="section-description">
+          Dari pencucian bahan baku hingga pengemasan cleanroom, seluruh tahapan dirancang untuk menjaga kerenyahan dan higienitas maksimal.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-step-card">
+          <span class="process-step-num">PILAR 01</span>
+          <h3 class="process-step-title">Sortir Bahan Optik &amp; Manual</h3>
+          <p class="process-step-desc">Kacang tanah Tuban disortir ganda memastikan bebas jamur aflatoksin dan butiran apek.</p>
+        </div>
+        <div class="process-step-card">
+          <span class="process-step-num">PILAR 02</span>
+          <h3 class="process-step-title">Gilingan Rempah Segar Harian</h3>
+          <p class="process-step-desc">Kencur emprit Boyolali, ketumbar sangrai, dan daun jeruk purut dicacah segar setiap pagi.</p>
+        </div>
+        <div class="process-step-card">
+          <span class="process-step-num">PILAR 03</span>
+          <h3 class="process-step-title">Wajan Otomatis 165°C Stabil</h3>
+          <p class="process-step-desc">Penggorengan otomatis dengan pengatur suhu digital mencegah akrilamida dan minyak terhidrolisis.</p>
+        </div>
+        <div class="process-step-card">
+          <span class="process-step-num">PILAR 04</span>
+          <h3 class="process-step-title">Tiris Sentrifugal 1200 RPM</h3>
+          <p class="process-step-desc">Memisahkan minyak residu hingga kadar lemak di bawah 22%. Rempeyek renyah, tidak serak.</p>
+        </div>
+        <div class="process-step-card">
+          <span class="process-step-num">PILAR 05</span>
+          <h3 class="process-step-title">Cleanroom Nitrogen Flushing</h3>
+          <p class="process-step-desc">Pengemasan di ruang higienis bertekanan positif dengan gas nitrogen (O₂ &lt; 0.5%) tahan 12 bulan alami.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Kalkulator B2B -->
+  <section class="section" id="kalkulator">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">TRANSPARANSI BISNIS &amp; LOGISTIK</span>
+        <h2 class="section-title">Kalkulator Kemitraan &amp; Grosir B2B</h2>
+        <p class="section-description">
+          Hitung estimasi modal, volume kubikasi pengiriman (CBM), diskon kuantiti, dan margin laba secara instan.
+        </p>
+      </div>
+
+      <div class="calculator-panel">
+        <div class="calc-grid">
+          <div class="calc-form-side">
+            <h3 style="font-size: 1.35rem; margin-bottom: 1.5rem;">Parameter Kebutuhan Pasokan</h3>
+            
+            <div class="calc-group">
+              <label for="calc-channel-select">Skema Kemitraan Usaha</label>
+              <select id="calc-channel-select" class="calc-select">
+                <option value="distributor">Distributor Resmi Wilayah (Ritel Modern/Tradisional)</option>
+                <option value="horeka">Pasokan Dapur Horeka (Hotel, Resto &amp; Maskapai)</option>
+                <option value="maklon">Maklon / Private Label (Merek Anda Sendiri)</option>
+                <option value="ekspor">Kontainer Ekspor (FOB Tanjung Priok)</option>
+              </select>
+            </div>
+
+            <div class="calc-group">
+              <label for="calc-package-select">Pilihan Format Kemasan</label>
+              <select id="calc-package-select" class="calc-select">
+                <option value="pouch">Stand-up Pouch Matte 150g (24 Pouch / Karton)</option>
+                <option value="canister">Canister Tinplate Food-Grade 250g (16 Canister / Karton)</option>
+                <option value="horeka">Bulk Master Box 5 Kg (Inner Polybag Khusus Dapur)</option>
+              </select>
+            </div>
+
+            <div class="calc-group">
+              <label for="calc-volume-slider">Volume Pesanan Per Batch</label>
+              <div class="range-slider-wrap">
+                <input type="range" id="calc-volume-slider" class="range-slider" min="10" max="500" step="5" value="60">
+                <div class="slider-val-box" id="calc-volume-readout">60 Karton</div>
+              </div>
+            </div>
+
+            <div class="calc-group">
+              <label for="calc-region-select">Wilayah Tujuan Pengiriman</label>
+              <select id="calc-region-select" class="calc-select">
+                <option value="jawa">Jawa - Bali (Gudang Distribusi Resmi)</option>
+                <option value="sumatera">Sumatera &amp; Kalimantan (Kargo Darat/Laut)</option>
+                <option value="timur">Sulawesi, Maluku, &amp; Papua</option>
+                <option value="ekspor">Pelabuhan Tanjung Priok (FOB Sea Freight)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="calc-result-side">
+            <div>
+              <span class="badge badge-amber" style="margin-bottom: 1rem;">Estimasi Finansial &amp; Logistik</span>
+              <div class="result-kpi-box">
+                <div class="label">Total Unit Kemasan</div>
+                <div class="val-highlight" id="res-total-units">1.440 Pcs</div>
+              </div>
+              <div class="result-kpi-box">
+                <div class="label">Estimasi Nilai Investasi Grosir</div>
+                <div class="val-highlight" id="res-total-invest" style="color: var(--daun-jeruk);">Rp 25.308.000</div>
+              </div>
+              <div class="result-row">
+                <span style="color: var(--text-muted);">Harga Rata-rata per Unit:</span>
+                <strong id="res-unit-price">Rp 17.575</strong>
+              </div>
+              <div class="result-row">
+                <span style="color: var(--text-muted);">Proyeksi Margin Laba Mitra:</span>
+                <strong id="res-profit-margin" style="color: var(--success);">~Rp 7.086.000 (28%)</strong>
+              </div>
+              <div class="result-row">
+                <span style="color: var(--text-muted);">Estimasi Kubikasi &amp; Bobot:</span>
+                <strong id="res-cbm">2.58 CBM (228 kg)</strong>
+              </div>
+              <div class="result-row">
+                <span style="color: var(--text-muted);">Lead Time Produksi Batch:</span>
+                <strong id="res-leadtime">3-5 Hari Kerja</strong>
+              </div>
+            </div>
+
+            <div style="margin-top: 1.5rem;">
+              <button class="btn btn-primary" style="width: 100%;" onclick="openSampleModalWithProduct('Simulasi Paket B2B Kalkulator')">
+                Ajukan Proposal &amp; Sampel Uji Rasa
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: PeyekVision™ QC -->
+  <section class="section" id="peyekvision">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">TEKNOLOGI INSPEKSI MUTU REAL-TIME</span>
+        <h2 class="section-title">PeyekVision™: Edge AI Quality Control</h2>
+        <p class="section-description">
+          Model computer vision YOLOv11 memantau konveyor pendinginan untuk menghitung kerapuhan dan kepadatan kacang secara otomatis.
+        </p>
+      </div>
+
+      <div class="vision-scanner-container">
+        <div class="vision-header">
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div class="vision-live-indicator">
+              <span class="live-dot"></span>
+              <span>LINE A: CONVEYOR CAM-04 (1080p @ 60 FPS)</span>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 0.8rem; color: #A1A1AA;">MODEL: PEYEK-YOLO-V11N-PROD</span>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <button class="btn btn-sm btn-secondary" id="qc-toggle-btn">Jeda Kamera QC</button>
+            <button class="btn btn-sm btn-outline-amber" id="qc-inject-defect-btn">Simulasi Kepingan Cacat</button>
+          </div>
+        </div>
+
+        <div class="conveyor-viewport">
+          <div class="conveyor-belt-grid"></div>
+          <div class="conveyor-items-row">
+            <div class="vision-piece">
+              <div class="bounding-box-ai" id="qc-box-1">
+                <span class="ai-tag-floating">BATCH-088-A: LOLOS (23 Kacang)</span>
+              </div>
+              <svg width="90" height="80" viewBox="0 0 160 150" fill="none">
+                <ellipse cx="80" cy="75" rx="68" ry="60" fill="#D99738"/>
+                <ellipse cx="55" cy="50" rx="9" ry="6" fill="#8B3A18"/>
+                <ellipse cx="105" cy="62" rx="10" ry="7" fill="#8B3A18"/>
+                <path d="M72 45Q80 43 85 48" stroke="#1E3A2B" stroke-width="2.5"/>
+              </svg>
+            </div>
+            <div class="vision-piece">
+              <div class="bounding-box-ai" id="qc-box-2">
+                <span class="ai-tag-floating">BATCH-088-B: LOLOS (21 Kacang)</span>
+              </div>
+              <svg width="90" height="80" viewBox="0 0 160 150" fill="none">
+                <ellipse cx="80" cy="75" rx="68" ry="60" fill="#E6A847"/>
+                <ellipse cx="60" cy="55" rx="9" ry="6" fill="#8B3A18"/>
+                <ellipse cx="95" cy="65" rx="10" ry="7" fill="#8B3A18"/>
+              </svg>
+            </div>
+            <div class="vision-piece">
+              <div class="bounding-box-ai rejected" id="qc-box-3">
+                <span class="ai-tag-floating">DEFECT: KACANG &lt; 14 (REJECT)</span>
+              </div>
+              <svg width="85" height="75" viewBox="0 0 160 150" fill="none">
+                <ellipse cx="80" cy="75" rx="60" ry="55" fill="#D99738"/>
+                <ellipse cx="65" cy="60" rx="8" ry="5" fill="#8B3A18"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="vision-telemetry-grid">
+          <div class="v-telemetry-card">
+            <div class="v-title">Total Keping Terinspeksi</div>
+            <div class="v-data" id="qc-total-inspected">14.280</div>
+          </div>
+          <div class="v-telemetry-card">
+            <div class="v-title">Tingkat Lolos Mutu (Pass Rate)</div>
+            <div class="v-data" style="color: #4ADE80;" id="qc-pass-rate">98.50%</div>
+          </div>
+          <div class="v-telemetry-card">
+            <div class="v-title">Pneumatic Auto-Rejects</div>
+            <div class="v-data" style="color: #F87171;" id="qc-defect-count">214</div>
+          </div>
+          <div class="v-telemetry-card">
+            <div class="v-title">Indeks Kematangan (LAB Emas)</div>
+            <div class="v-data" style="color: #FBBF24;">64.8 L* (Optimal)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Portal Operasional -->
+  <section class="section" id="dashboard" style="background-color: var(--bg-surface-warm); border-top: 1px solid var(--border-warm);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">TRANSPARANSI TATA KELOLA OPERASIONAL</span>
+        <h2 class="section-title">Portal Operasional &amp; Rantai Pasok Terpadu</h2>
+        <p class="section-description">
+          Memperlihatkan arsitektur data internal kami: pemantauan shift wajan, stok petani binaan, dan pelacakan kontainer ekspor.
+        </p>
+      </div>
+
+      <div class="dashboard-preview-card">
+        <div class="dash-topbar">
+          <div class="dash-tabs-nav">
+            <button class="dash-tab-btn active" data-dash-view="dash-view-produksi">Shift Produksi Aktif</button>
+            <button class="dash-tab-btn" data-dash-view="dash-view-bahan">Stok Bahan Baku Petani</button>
+            <button class="dash-tab-btn" data-dash-view="dash-view-ekspor">Status Pengiriman &amp; Ekspor</button>
+          </div>
+          <div style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-muted);">
+            SHIFT 1 (BOYOLALI LINE A &amp; B)
+          </div>
+        </div>
+
+        <div class="dash-body">
+          <div class="dash-view-content" id="dash-view-produksi">
+            <div class="dash-kpis">
+              <div class="dash-kpi-box">
+                <div class="dash-kpi-title">Output Hari Ini</div>
+                <div class="dash-kpi-val">840 kg</div>
+              </div>
+              <div class="dash-kpi-box">
+                <div class="dash-kpi-title">Suhu Wajan Rata-rata</div>
+                <div class="dash-kpi-val" style="color: var(--primary-terracotta);">165.4°C</div>
+              </div>
+              <div class="dash-kpi-box">
+                <div class="dash-kpi-title">Asam Lemak Bebas (FFA)</div>
+                <div class="dash-kpi-val" style="color: var(--success);">0.18%</div>
+              </div>
+              <div class="dash-kpi-box">
+                <div class="dash-kpi-title">Kadar O₂ Kemasan</div>
+                <div class="dash-kpi-val">&lt; 0.35%</div>
+              </div>
+            </div>
+
+            <table class="dash-table">
+              <thead>
+                <tr>
+                  <th>Nomor Batch</th>
+                  <th>Varian Produk</th>
+                  <th>Wajan Line</th>
+                  <th>Suhu / Minyak</th>
+                  <th>Status Mutu</th>
+                  <th>Target Selesai</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="font-mono"><strong>BATCH-2026-PB-088</strong></td>
+                  <td>Rempeyek Kacang Daun Jeruk Pouch</td>
+                  <td>Wajan Termo-02</td>
+                  <td>165.2°C • FFA 0.18%</td>
+                  <td><span class="badge badge-daunjeruk">Pengemasan Nitrogen</span></td>
+                  <td class="font-mono">14:30 WIB (96 Karton)</td>
+                </tr>
+                <tr>
+                  <td class="font-mono"><strong>BATCH-2026-PB-089</strong></td>
+                  <td>Rempeyek Teri Medan Canister</td>
+                  <td>Wajan Termo-01</td>
+                  <td>164.8°C • FFA 0.16%</td>
+                  <td><span class="badge badge-amber">Sentrifugasi 1200 RPM</span></td>
+                  <td class="font-mono">15:45 WIB (48 Karton)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="dash-view-content" id="dash-view-bahan" style="display: none;">
+            <div class="dash-kpis">
+              <div class="dash-kpi-box">
+                <div class="dash-kpi-title">Stok Kacang Tuban</div>
+                <div class="dash-kpi-val">4.250 kg</div>
+              </div>
+              <div class="dash-kpi-box">
+                <div class="dash-kpi-title">Teri Belawan Coldchain</div>
+                <div class="dash-kpi-val">820 kg</div>
+              </div>
+              <div class="dash-kpi-box">
+                <div class="dash-kpi-title">Daun Jeruk Segar</div>
+                <div class="dash-kpi-val">95 kg</div>
+              </div>
+              <div class="dash-kpi-box">
+                <div class="dash-kpi-title">Minyak Sawit CP8</div>
+                <div class="dash-kpi-val">2.800 L</div>
+              </div>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); background: #FFF; padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-warm);">
+              🌱 Bahan baku diserap dari 3 kelompok tani binaan di Tuban &amp; Boyolali dengan penjaminan harga adil dan pengujian kadar air &lt; 8%.
+            </p>
+          </div>
+
+          <div class="dash-view-content" id="dash-view-ekspor" style="display: none;">
+            <table class="dash-table">
+              <thead>
+                <tr>
+                  <th>ID Pengiriman</th>
+                  <th>Destinasi</th>
+                  <th>Volume</th>
+                  <th>Moda Logistik</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="font-mono"><strong>PO-2026-SG-044</strong></td>
+                  <td>Jurong Port Logistics, Singapura</td>
+                  <td>420 Karton Canister</td>
+                  <td>Kontainer 20ft (Sea Freight)</td>
+                  <td><span class="badge badge-daunjeruk">Customs Clearance</span></td>
+                </tr>
+                <tr>
+                  <td class="font-mono"><strong>PO-2026-JKT-112</strong></td>
+                  <td>Pusat Distribusi Retail Jabodetabek</td>
+                  <td>250 Karton Pouch</td>
+                  <td>Armada Truk Berpendingin</td>
+                  <td><span class="badge badge-amber">Dalam Perjalanan Tol Cipali</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Permintaan Sampel -->
+  <section class="section" id="kemitraan">
+    <div class="container" style="max-width: 900px;">
+      <div class="section-header">
+        <span class="section-eyebrow">UJI MUTU &amp; RASA LANGSUNG</span>
+        <h2 class="section-title">Ajukan Paket Sampel Uji Rasa Resmi</h2>
+        <p class="section-description">
+          Paket tester 3 varian rempeyek untuk divisi purchasing, koki, atau calon distributor dikirim langsung dengan kemasan nitrogen-flush.
+        </p>
+      </div>
+
+      <div style="background-color: var(--bg-surface); border: 1px solid var(--border-warm); border-radius: var(--radius-xl); padding: 2.5rem; box-shadow: var(--shadow-warm-lg);">
+        <form id="sample-request-form">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.4rem;">Nama PIC / Pemohon *</label>
+              <input type="text" id="sample-pic" class="calc-input" placeholder="Contoh: Bpk. Budi Santoso" required>
+            </div>
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.4rem;">Nama Perusahaan / Toko *</label>
+              <input type="text" id="sample-company" class="calc-input" placeholder="Contoh: PT Boga Nusantara" required>
+            </div>
+          </div>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem;">
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.4rem;">Nomor WhatsApp Resmi *</label>
+              <input type="tel" id="sample-phone" class="calc-input" placeholder="0812-xxxx-xxxx" required>
+            </div>
+            <div>
+              <label style="display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.4rem;">Kategori Usaha</label>
+              <select class="calc-select" id="sample-category">
+                <option>Distributor / Grosir Pangan</option>
+                <option>Supermarket / Minimarket Modern</option>
+                <option>Hotel / Resto / Maskapai (Horeka)</option>
+                <option>Brand Pemilik (Maklon Private Label)</option>
+                <option>Trader Ekspor</option>
+              </select>
+            </div>
+          </div>
+          <div style="margin-bottom: 1.5rem;">
+            <label style="display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.4rem;">Alamat Pengiriman Sampel *</label>
+            <textarea class="calc-input" rows="3" placeholder="Alamat kantor / gudang pengiriman paket sampel..." required></textarea>
+          </div>
+          <div style="margin-bottom: 1.5rem; font-size: 0.775rem; color: var(--text-muted);">
+            🔒 Kepatuhan UU PDP No. 27 Tahun 2022: Data kontak dan identitas perusahaan yang Anda kirimkan hanya digunakan untuk keperluan pengiriman sampel dan verifikasi tim sales PT PB.
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+            Kirim Permohonan Sampel Resmi &rarr;
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+            <div class="brand-logo-badge" style="width: 40px; height: 40px; font-size: 1.15rem;">PB</div>
+            <div>
+              <h3 style="color: #FFFFFF; font-size: 1.05rem; margin: 0;">PT PEYEK BUDASIH</h3>
+              <span style="font-family: var(--font-mono); font-size: 0.7rem; color: #A8A29E;">NUSANTARA FOOD IND.</span>
+            </div>
+          </div>
+          <p style="font-size: 0.85rem; color: #A8A29E; line-height: 1.6; margin-bottom: 1.25rem;">
+            Industri makanan ringan tradisional modern bersertifikat HACCP, BPOM RI MD, dan Halal.
+          </p>
+          <div style="font-size: 0.8rem; color: #78716C;">
+            NIB: 0220108374921 • NPWP: 42.819.381.2-527.000
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Fasilitas Produksi</h4>
+          <p style="font-size: 0.85rem; color: #A8A29E; line-height: 1.6; margin-bottom: 1rem;">
+            <strong>Pabrik Boyolali:</strong><br>
+            Kawasan Industri Teras, Solo-Semarang Km. 18, Boyolali, Jawa Tengah
+          </p>
+          <p style="font-size: 0.85rem; color: #A8A29E; line-height: 1.6;">
+            <strong>Pabrik Sidoarjo:</strong><br>
+            Kawasan Pergudangan Tambaksawah, Waru, Sidoarjo
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Akses Cepat</h4>
+          <ul>
+            <li><a href="#profil">Profil &amp; Nilai Unggul</a></li>
+            <li><a href="#produk">Katalog &amp; Spek Lab</a></li>
+            <li><a href="#kalkulator">Kalkulator Grosir &amp; CBM</a></li>
+            <li><a href="#peyekvision">PeyekVision™ AI QC</a></li>
+            <li><a href="#dashboard">Portal Operasional</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak &amp; Kemitraan</h4>
+          <p style="font-size: 0.85rem; color: #A8A29E; line-height: 1.6;">
+            <strong>Kantor Pemasaran:</strong><br>
+            Menara Rajawali Lt. 12, Mega Kuningan, Jakarta Selatan<br>
+            WhatsApp B2B: +62 811-9872-1998<br>
+            Email: kemitraan@peyekbudasih.co.id
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>&copy; 2026 PT Peyek Budasih Nusantara. Hak Cipta Dilindungi Undang-Undang.</div>
+        <div style="display: flex; gap: 1.5rem;">
+          <a href="#" style="color: #78716C; text-decoration: none;">Kebijakan Privasi (UU PDP)</a>
+          <a href="#" style="color: #78716C; text-decoration: none;">Sertifikasi Mutu</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Chat Button -->
+  <button class="floating-assistant-btn" id="toggle-chat-btn">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+    <span>Tanya Asisten Kemitraan</span>
+  </button>
+
+  <!-- Chat Window -->
+  <aside class="chat-modal-window" id="chat-window">
+    <div class="chat-header">
+      <div>
+        <h4 style="font-size:0.95rem; margin:0;">Asisten Kemitraan PT PB</h4>
+        <span style="font-size:0.725rem; color:#A3C2AF;">Spek Produk, MOQ &amp; Regulasi</span>
+      </div>
+      <button class="chat-close-btn" id="chat-close-btn">&times;</button>
+    </div>
+    <div class="chat-messages-area" id="chat-messages">
+      <div class="msg-bubble msg-assistant">
+        Selamat datang di <strong>PT Peyek Budasih Nusantara</strong>. Saya asisten cerdas kemitraan yang dapat membantu Anda mengenai:
+        <br>• Ketentuan Minimal Order (MOQ)
+        <br>• Prosedur Maklon / Private Label
+        <br>• Keamanan Kemasan Ekspor Laut &amp; Udara
+        <br>• Salinan Sertifikat Halal &amp; BPOM MD
+      </div>
+    </div>
+    <div class="chat-quick-chips">
+      <button class="quick-chip" data-prompt="Berapa MOQ untuk distributor baru?">Berapa MOQ?</button>
+      <button class="quick-chip" data-prompt="Apakah bisa maklon merek sendiri?">Syarat Maklon</button>
+      <button class="quick-chip" data-prompt="Bagaimana keamanan kemasan untuk ekspor?">Kemasan Ekspor</button>
+      <button class="quick-chip" data-prompt="Apakah ada sertifikat Halal & BPOM?">Sertifikasi &amp; Lab</button>
+    </div>
+    <div class="chat-input-bar">
+      <input type="text" id="chat-input" placeholder="Tanya ketentuan pasokan / maklon...">
+      <button id="chat-send-btn">Kirim</button>
+    </div>
+  </aside>
+
+  <!-- Specs Modal -->
+  <div class="modal-overlay" id="specs-modal">
+    <div class="modal-card">
+      <button class="modal-close-corner" onclick="closeProductModal()">&times;</button>
+      <div id="specs-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Sample Modal -->
+  <div class="modal-overlay" id="sample-modal">
+    <div class="modal-card">
+      <button class="modal-close-corner" onclick="document.getElementById('sample-modal').classList.remove('open')">&times;</button>
+      <div style="margin-bottom: 1.5rem;">
+        <span class="badge badge-terracotta" style="margin-bottom: 0.5rem;">Sampel Uji Rasa Resmi</span>
+        <h3 style="font-size: 1.4rem;">Permohonan Sampel B2B PT Peyek Budasih</h3>
+        <p style="font-size: 0.85rem; color: var(--text-muted);">
+          Paket tester 3 varian rempeyek premium akan dikirimkan untuk evaluasi tim purchasing dan dapur perusahaan Anda.
+        </p>
+      </div>
+      <form onsubmit="event.preventDefault(); alert('Permohonan sampel berhasil diajukan! Tim kami akan menghubungi WhatsApp Anda.'); document.getElementById('sample-modal').classList.remove('open');">
+        <div style="margin-bottom: 1rem;">
+          <label style="display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.35rem;">Nama Lengkap / Jabatan *</label>
+          <input type="text" class="calc-input" placeholder="Nama PIC Purchasing / Pemilik" required>
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <label style="display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.35rem;">Nama Perusahaan *</label>
+          <input type="text" class="calc-input" placeholder="Nama CV/PT/Resto/Toko" required>
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <label style="display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.35rem;">Nomor WhatsApp Aktif *</label>
+          <input type="tel" class="calc-input" placeholder="08xxxxxxxxxx" required>
+        </div>
+        <div style="margin-bottom: 1.5rem;">
+          <label style="display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 0.35rem;">Alamat Pengiriman Sampel *</label>
+          <textarea class="calc-input" rows="2" placeholder="Alamat lengkap penerima..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Ajukan Sampel Tester Sekarang</button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // Master Data
+    const PRODUCT_DATA = [
+      {
+        id: 'peyek-kacang-super',
+        nama: 'Rempeyek Kacang Tanah Super Daun Jeruk',
+        kategori: ['ritel', 'ekspor'],
+        tag: 'Flagship Terlaris',
+        deskripsi: 'Kacang tanah Tuban & Wonogiri dengan rempah kencur tumbuk kasar dan irisan daun jeruk purut segar. Renyah gurih tanpa rasa apek.',
+        kemasan: 'Stand-up Pouch Alumunium Foil Matte 150g',
+        masaSimpan: '12 Bulan (Nitrogen Flush)',
+        bpom: 'BPOM RI MD 273111003450',
+        halal: 'ID00110000234190122',
+        kadarAir: '1.42%',
+        kadarLemak: '22.8%',
+        hargaB2B: 18500,
+        moq: '5 Karton (120 Pouch)',
+        dimensiKarton: '48 x 32 x 28 cm (24 Pouch/Karton)'
+      },
+      {
+        id: 'peyek-teri-medan',
+        nama: 'Rempeyek Teri Medan Renyah Emas',
+        kategori: ['ritel', 'canister', 'ekspor'],
+        tag: 'Ekspor Grade',
+        deskripsi: 'Teri nasi Belawan kualitas ekspor. Gurih asin alami sari laut berpadu aroma ketumbar wangi, tidak amis, sangat renyah dan tinggi kalsium.',
+        kemasan: 'Canister Tinplate Food-Grade 200g & Pouch 120g',
+        masaSimpan: '12 Bulan',
+        bpom: 'BPOM RI MD 273111003451',
+        halal: 'ID00110000234190122',
+        kadarAir: '1.38%',
+        kadarLemak: '20.1%',
+        hargaB2B: 24000,
+        moq: '4 Karton (96 Pouch)',
+        dimensiKarton: '45 x 30 x 30 cm'
+      },
+      {
+        id: 'peyek-udang-rebon',
+        nama: 'Rempeyek Udang Rebon Gurih Pesisir',
+        kategori: ['ritel', 'horeka'],
+        tag: 'Kaya Kalsium',
+        deskripsi: 'Udang rebon pesisir utara dicuci air ozon dan disangrai higienis. Memberikan aroma panggangan khas laut yang membangkitkan selera.',
+        kemasan: 'Pouch 130g & Bulk Karton 3kg (Horeka)',
+        masaSimpan: '10 Bulan',
+        bpom: 'BPOM RI MD 273111003452',
+        halal: 'ID00110000234190122',
+        kadarAir: '1.55%',
+        kadarLemak: '21.4%',
+        hargaB2B: 19500,
+        moq: '5 Karton',
+        dimensiKarton: '50 x 35 x 30 cm'
+      },
+      {
+        id: 'peyek-kacang-hijau',
+        nama: 'Rempeyek Kacang Hijau Khas Jawa Timur',
+        kategori: ['ritel', 'canister'],
+        tag: 'Tradisi Autentik',
+        deskripsi: 'Kacang hijau lokal direndam kaldu rempah sebelum digoreng, menghasilkan tekstur renyah empuk yang tidak keras saat digigit. Tinggi serat.',
+        kemasan: 'Pouch 150g & Canister Tin 250g',
+        masaSimpan: '12 Bulan',
+        bpom: 'BPOM RI MD 273111003453',
+        halal: 'ID00110000234190122',
+        kadarAir: '1.48%',
+        kadarLemak: '19.5%',
+        hargaB2B: 17500,
+        moq: '5 Karton',
+        dimensiKarton: '48 x 32 x 28 cm'
+      },
+      {
+        id: 'peyek-kedelai-hitam',
+        nama: 'Rempeyek Kedelai Hitam & Kencur Spesial',
+        kategori: ['canister', 'ekspor'],
+        tag: 'Antioksidan Alami',
+        deskripsi: 'Kedelai hitam Malika lokal yang kaya antosianin. Cita rasa gurih kacang pekat berpadu ketumbar sangrai dan kencur segar Boyolali.',
+        kemasan: 'Exclusive Gift Canister 250g',
+        masaSimpan: '12 Bulan',
+        bpom: 'BPOM RI MD 273111003454',
+        halal: 'ID00110000234190122',
+        kadarAir: '1.40%',
+        kadarLemak: '21.0%',
+        hargaB2B: 26500,
+        moq: '3 Karton (48 Canister)',
+        dimensiKarton: '46 x 35 x 32 cm'
+      },
+      {
+        id: 'peyek-bulk-horeka',
+        nama: 'Rempeyek Curah Horeka (Hotel, Katering & Resto)',
+        kategori: ['horeka'],
+        tag: 'Efisiensi Dapur B2B',
+        deskripsi: 'Kemasan karton berlapis polybag kedap udara untuk dapur hotel, restoran, dan katering penerbangan. Kepingan utuh terproteksi.',
+        kemasan: 'Master Box 5 Kg (Inner Polybag Food Grade)',
+        masaSimpan: '6 Bulan',
+        bpom: 'BPOM RI MD 273111003450',
+        halal: 'ID00110000234190122',
+        kadarAir: '1.60%',
+        kadarLemak: '22.0%',
+        hargaB2B: 420000,
+        moq: '10 Karton (50 Kg)',
+        dimensiKarton: '55 x 40 x 40 cm'
+      }
+    ];
+
+    function renderProductGrid(filterCategory) {
+      const container = document.getElementById('products-grid-container');
+      if (!container) return;
+      const filtered = filterCategory === 'semua' ? PRODUCT_DATA : PRODUCT_DATA.filter(p => p.kategori.includes(filterCategory));
+      container.innerHTML = filtered.map(p => `
+        <div class="product-card">
+          <div class="product-img-box">
+            <span class="badge badge-terracotta" style="position: absolute; top: 1rem; left: 1rem;">${p.tag}</span>
+            <svg width="150" height="140" viewBox="0 0 160 150" fill="none">
+              <ellipse cx="80" cy="75" rx="68" ry="60" fill="#E6A847" />
+              <path d="M22 68C20 40 45 22 80 20C115 18 142 42 138 75C134 108 112 128 78 126C44 124 24 96 22 68Z" fill="#D99738" />
+              <ellipse cx="55" cy="50" rx="9" ry="6" transform="rotate(-25 55 50)" fill="#8B3A18" />
+              <ellipse cx="105" cy="62" rx="10" ry="7" transform="rotate(35 105 62)" fill="#8B3A18" />
+              <ellipse cx="78" cy="85" rx="8" ry="6" fill="#8B3A18" />
+              <path d="M72 45Q80 43 85 48" stroke="#1E3A2B" stroke-width="2.5" stroke-linecap="round" />
+              <path d="M92 78Q98 76 102 82" stroke="#1E3A2B" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="product-content">
+            <h3 class="product-title">${p.nama}</h3>
+            <p class="product-desc">${p.deskripsi}</p>
+            <div class="product-specs-list">
+              <div class="spec-row"><span>Kemasan</span><strong>${p.kemasan.split('(')[0]}</strong></div>
+              <div class="spec-row"><span>Masa Simpan</span><strong>${p.masaSimpan}</strong></div>
+              <div class="spec-row"><span>Kadar Air Lab</span><strong style="color:var(--success); font-family:var(--font-mono);">${p.kadarAir}</strong></div>
+              <div class="spec-row"><span>Legalitas</span><strong>BPOM MD & Halal</strong></div>
+            </div>
+            <button class="btn btn-secondary btn-sm" onclick="openProductModal('${p.id}')">Lembar Uji Lab &amp; Spek B2B</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    window.openProductModal = function(id) {
+      const p = PRODUCT_DATA.find(x => x.id === id);
+      if (!p) return;
+      const modal = document.getElementById('specs-modal');
+      const body = document.getElementById('specs-modal-body');
+      body.innerHTML = `
+        <span class="badge badge-daunjeruk" style="margin-bottom:0.5rem;">Dokumen Spesifikasi Mutu Pangan</span>
+        <h3 style="font-size:1.45rem; margin:0.25rem 0 1rem;">${p.nama}</h3>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1.25rem;">
+          <div style="background:var(--bg-surface-warm); padding:0.85rem; border-radius:6px; border:1px solid var(--border-warm);">
+            <div style="font-size:0.75rem; color:var(--text-muted);">NOMOR BPOM MD</div>
+            <div style="font-family:var(--font-mono); font-weight:700;">${p.bpom}</div>
+          </div>
+          <div style="background:var(--bg-surface-warm); padding:0.85rem; border-radius:6px; border:1px solid var(--border-warm);">
+            <div style="font-size:0.75rem; color:var(--text-muted);">KETETAPAN HALAL</div>
+            <div style="font-family:var(--font-mono); font-weight:700;">${p.halal}</div>
+          </div>
+        </div>
+        <table style="width:100%; border-collapse:collapse; font-size:0.85rem; margin-bottom:1.25rem;">
+          <tr style="background:var(--bg-surface-tint); border-bottom:1px solid var(--border-warm);">
+            <th style="padding:0.5rem; text-align:left;">Parameter Uji</th>
+            <th style="padding:0.5rem; text-align:left;">Hasil Uji Lab</th>
+            <th style="padding:0.5rem; text-align:left;">Standar Mutu</th>
+          </tr>
+          <tr style="border-bottom:1px solid var(--border-warm);"><td style="padding:0.5rem;">Kadar Air</td><td style="padding:0.5rem; color:var(--success); font-weight:700;">${p.kadarAir}</td><td style="padding:0.5rem;">Maks 2.0%</td></tr>
+          <tr style="border-bottom:1px solid var(--border-warm);"><td style="padding:0.5rem;">Asam Lemak Bebas (FFA)</td><td style="padding:0.5rem; color:var(--success); font-weight:700;">0.18%</td><td style="padding:0.5rem;">Maks 0.30%</td></tr>
+          <tr style="border-bottom:1px solid var(--border-warm);"><td style="padding:0.5rem;">Pengawet Sintesis</td><td style="padding:0.5rem; color:var(--primary-terracotta); font-weight:700;">0% (Negatif)</td><td style="padding:0.5rem;">Bebas Pengawet</td></tr>
+        </table>
+        <div style="display:flex; justify-content:flex-end; gap:0.5rem;">
+          <button class="btn btn-secondary" onclick="closeProductModal()">Tutup</button>
+          <button class="btn btn-primary" onclick="closeProductModal(); openSampleModalWithProduct('${p.nama}')">Minta Sampel Tester</button>
+        </div>
+      `;
+      modal.classList.add('open');
+    };
+
+    window.closeProductModal = function() {
+      document.getElementById('specs-modal').classList.remove('open');
+    };
+
+    window.openSampleModalWithProduct = function(name) {
+      document.getElementById('sample-modal').classList.add('open');
+    };
+
+    // Kalkulator
+    function initB2BCalculator() {
+      const slider = document.getElementById('calc-volume-slider');
+      const readout = document.getElementById('calc-volume-readout');
+      const channel = document.getElementById('calc-channel-select');
+      const pkg = document.getElementById('calc-package-select');
+
+      function update() {
+        const cartons = parseInt(slider.value, 10);
+        readout.textContent = cartons + ' Karton';
+        let unitsPerCarton = pkg.value === 'canister' ? 16 : 24;
+        if (pkg.value === 'horeka') unitsPerCarton = 1;
+
+        const totalUnits = cartons * unitsPerCarton;
+        let basePrice = pkg.value === 'canister' ? 25000 : (pkg.value === 'horeka' ? 380000 : 18500);
+        let discount = cartons >= 150 ? 0.10 : (cartons >= 50 ? 0.05 : 0);
+        const unitPrice = Math.round(basePrice * (1 - discount));
+        const totalInvest = unitPrice * totalUnits;
+        const profitMargin = Math.round(totalInvest * 0.28);
+
+        document.getElementById('res-total-units').textContent = totalUnits.toLocaleString('id-ID') + (pkg.value === 'horeka' ? ' Box (5kg)' : ' Pcs');
+        document.getElementById('res-unit-price').textContent = 'Rp ' + unitPrice.toLocaleString('id-ID');
+        document.getElementById('res-total-invest').textContent = 'Rp ' + totalInvest.toLocaleString('id-ID');
+        document.getElementById('res-profit-margin').textContent = '~Rp ' + profitMargin.toLocaleString('id-ID') + ' (28%)';
+        document.getElementById('res-cbm').textContent = (cartons * 0.043).toFixed(2) + ' CBM (' + (cartons * 3.8).toFixed(0) + ' kg)';
+      }
+
+      slider.addEventListener('input', update);
+      channel.addEventListener('change', update);
+      pkg.addEventListener('change', update);
+      update();
+    }
+
+    // PeyekVision Simulation
+    function initPeyekVisionQC() {
+      let isRunning = true;
+      let total = 14280;
+      let defects = 214;
+      const counter = document.getElementById('qc-total-inspected');
+      const passRate = document.getElementById('qc-pass-rate');
+      const defectCount = document.getElementById('qc-defect-count');
+
+      setInterval(() => {
+        if (!isRunning) return;
+        total += 2;
+        counter.textContent = total.toLocaleString('id-ID');
+      }, 1000);
+
+      document.getElementById('qc-toggle-btn').addEventListener('click', function() {
+        isRunning = !isRunning;
+        this.textContent = isRunning ? 'Jeda Kamera QC' : 'Lanjutkan Inspeksi';
+      });
+
+      document.getElementById('qc-inject-defect-btn').addEventListener('click', () => {
+        defects += 1;
+        total += 1;
+        defectCount.textContent = defects.toString();
+        passRate.textContent = (((total - defects) / total) * 100).toFixed(2) + '%';
+        const box = document.getElementById('qc-box-2');
+        box.classList.add('rejected');
+        box.querySelector('.ai-tag-floating').textContent = 'DEFECT: RETAK (REJECTED)';
+        setTimeout(() => {
+          box.classList.remove('rejected');
+          box.querySelector('.ai-tag-floating').textContent = 'BATCH-088-B: LOLOS (21 Kacang)';
+        }, 3000);
+      });
+    }
+
+    // Dashboard tabs
+    function initDashboard() {
+      const tabs = document.querySelectorAll('.dash-tab-btn');
+      tabs.forEach(t => {
+        t.addEventListener('click', () => {
+          tabs.forEach(x => x.classList.remove('active'));
+          t.classList.add('active');
+          document.querySelectorAll('.dash-view-content').forEach(v => v.style.display = 'none');
+          const target = t.getAttribute('data-dash-view');
+          document.getElementById(target).style.display = 'block';
+        });
+      });
+    }
+
+    // Chatbot
+    function initChat() {
+      const toggle = document.getElementById('toggle-chat-btn');
+      const win = document.getElementById('chat-window');
+      const close = document.getElementById('chat-close-btn');
+      const input = document.getElementById('chat-input');
+      const send = document.getElementById('chat-send-btn');
+      const msgs = document.getElementById('chat-messages');
+
+      toggle.addEventListener('click', () => win.classList.toggle('open'));
+      close.addEventListener('click', () => win.classList.remove('open'));
+
+      function handleMsg(txt) {
+        if (!txt.trim()) return;
+        const userDiv = document.createElement('div');
+        userDiv.className = 'msg-bubble msg-user';
+        userDiv.textContent = txt;
+        msgs.appendChild(userDiv);
+        input.value = '';
+
+        setTimeout(() => {
+          const q = txt.toLowerCase();
+          let reply = 'Terima kasih atas pertanyaan Anda. Kami melayani pasokan grosir ritel modern, horeka, maklon private label, dan ekspor. Tim sales kami siap membantu Anda via WhatsApp di +62 811-9872-1998.';
+          if (q.includes('moq') || q.includes('minimal')) {
+            reply = '<strong>Minimal Order Quantity (MOQ) PT PB:</strong><br>• Pouch Ritel: 5 Karton (120 pouch)<br>• Kaleng Canister: 3 Karton (48 kaleng)<br>• Curah Horeka: 10 Karton (50 kg).';
+          } else if (q.includes('maklon') || q.includes('merek sendiri')) {
+            reply = '<strong>Layanan Maklon Private Label:</strong><br>Kami dapat memproduksi rempeyek dengan merek Anda sendiri, lengkap dengan izin BPOM MD dan sertifikat Halal. Pilihan standing pouch ber-nitrogen flush dengan lead time pengerjaan 14 hari kerja.';
+          } else if (q.includes('ekspor') || q.includes('hancur')) {
+            reply = '<strong>Keamanan Ekspor:</strong><br>Kami menggunakan canister tinplate & master box 5-ply corrugated board anti-tekanan dengan honeycomb divider, menjamin keutuhan kepingan saat pengiriman kontainer laut ke Singapura, Malaysia, dan Eropa.';
+          } else if (q.includes('halal') || q.includes('bpom')) {
+            reply = '<strong>Legalitas Resmi:</strong><br>• BPOM RI MD: 273111003450<br>• Halal MUI: ID00110000234190122<br>• Standar Higienitas: HACCP & ISO 22000:2018.';
+          }
+          const botDiv = document.createElement('div');
+          botDiv.className = 'msg-bubble msg-assistant';
+          botDiv.innerHTML = reply;
+          msgs.appendChild(botDiv);
+          msgs.scrollTop = msgs.scrollHeight;
+        }, 500);
+      }
+
+      send.addEventListener('click', () => handleMsg(input.value));
+      input.addEventListener('keypress', e => { if (e.key === 'Enter') handleMsg(input.value); });
+      document.querySelectorAll('.quick-chip').forEach(c => {
+        c.addEventListener('click', () => handleMsg(c.getAttribute('data-prompt')));
+      });
+    }
+
+    // Sample form
+    function initSampleForm() {
+      const f = document.getElementById('sample-request-form');
+      if (f) {
+        f.addEventListener('submit', e => {
+          e.preventDefault();
+          const pic = document.getElementById('sample-pic').value;
+          const comp = document.getElementById('sample-company').value;
+          f.innerHTML = `
+            <div style="text-align:center; padding:1.5rem;">
+              <h3 style="font-size:1.35rem; margin-bottom:0.5rem; color:var(--success);">Permohonan Sampel Diterima</h3>
+              <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:1rem;">
+                Terima kasih Bpk/Ibu <strong>${pic}</strong> dari <strong>${comp}</strong>. Nomor Tiket Sampel Anda: <span style="font-family:var(--font-mono); font-weight:700; color:var(--primary-terracotta);">SMP-2026-PB-9941</span>. Tim sales kami akan menghubungi WhatsApp Anda.
+              </p>
+              <button class="btn btn-primary" onclick="location.reload()">Selesai</button>
+            </div>
+          `;
+        });
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderProductGrid('semua');
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.addEventListener('click', () => {
+          document.querySelectorAll('.filter-btn').forEach(x => x.classList.remove('active'));
+          b.classList.add('active');
+          renderProductGrid(b.getAttribute('data-filter'));
+        });
+      });
+      initB2BCalculator();
+      initPeyekVisionQC();
+      initDashboard();
+      initChat();
+      initSampleForm();
+    });
+  </script>
+</body>
+</html>
